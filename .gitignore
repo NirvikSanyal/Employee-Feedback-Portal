@@ -1,0 +1,24 @@
+# Local credentials; commit only example templates.
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencies, builds, logs and test artifacts.
+node_modules/
+dist/
+dist-ssr/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+
+# Supabase local state.
+backend/supabase/.temp/
+backend/supabase/.branches/
+
+# Machine-specific files.
+.DS_Store
+Thumbs.db
+.idea/

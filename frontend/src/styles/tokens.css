@@ -1,0 +1,11 @@
+﻿:root{
+  --paper:#F4F6F2; --surface:#FFFFFF; --ink:#17221E; --ink-2:#46564F; --ink-3:#7A8A82;
+  --line:#DCE3DE; --mist:#E5EDE8;
+  --evergreen:#1E4A3D; --evergreen-2:#2C6553;
+  --marigold:#E9A23B; --marigold-soft:#FBEFD9;
+  --s1:#C2412D; --s2:#DB7633; --s3:#C29A2E; --s4:#5F9450; --s5:#22745A;
+  --t1:#F8E2DD; --t2:#FAE7D8; --t3:#F5EDD2; --t4:#E3EEDC; --t5:#D9ECE3;
+  --sans:'Bricolage Grotesque', system-ui, sans-serif;
+  --serif:'Source Serif 4', Georgia, serif;
+  --r-sm:8px; --r-md:14px; --r-lg:20px;
+}

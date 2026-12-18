@@ -1,0 +1,30 @@
+project_id = "cadence"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+enable_signup = false
+
+[functions.check-feedback]
+verify_jwt = true
+
+[functions.draft-comment]
+verify_jwt = true
+
+[functions.growth-summary]
+verify_jwt = true

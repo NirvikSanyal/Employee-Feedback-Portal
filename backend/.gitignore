@@ -1,0 +1,15 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Supabase local state
+supabase/.temp/
+supabase/.branches/
+
+# Generated files
+node_modules/
+coverage/
+*.log
+.DS_Store
+Thumbs.db

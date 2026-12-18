@@ -1,0 +1,33 @@
+/* Motion-only polish; dimensions, colors, content, and layout stay in globals.css. */
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .btn,
+  .chip {
+    transition: box-shadow 260ms ease, background 150ms ease, border-color 150ms ease, transform 100ms ease;
+  }
+
+  .entry-card,
+  .avg-card,
+  .insight-card {
+    transition: box-shadow 260ms ease;
+  }
+
+  .btn:hover:not(:disabled),
+  .chip:hover {
+    box-shadow: 0 5px 16px -6px rgb(30 74 61 / 24%);
+  }
+
+  .entry-card:hover,
+  .avg-card:hover,
+  .insight-card:hover {
+    box-shadow: 0 12px 28px -18px rgb(23 34 30 / 28%);
+  }
+}
+
+/* Scroll-revealed content remains readable in printed/exported pages. */
+@media print {
+  [data-motion-reveal] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
+}

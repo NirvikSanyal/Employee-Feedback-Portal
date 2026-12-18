@@ -1,0 +1,20 @@
+{
+  "name": "cadence-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test --test-concurrency=1 tests/*.test.ts",
+    "test:db": "node --test tests/database.test.mjs",
+    "check": "deno check --config supabase/functions/deno.json supabase/functions/check-feedback/index.ts supabase/functions/draft-comment/index.ts supabase/functions/growth-summary/index.ts",
+    "lint": "deno lint --config supabase/functions/deno.json supabase/functions",
+    "provision:demo": "node --env-file=.env.local scripts/provision-demo.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "deno": "^2.9.9",
+    "supabase": "^3.7.0"
+  }
+}
