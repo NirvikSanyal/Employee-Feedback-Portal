@@ -22,3 +22,6 @@ backend/supabase/.branches/
 .DS_Store
 Thumbs.db
 .idea/
+
+# Vercel CLI local state.
+.vercel/
